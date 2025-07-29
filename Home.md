@@ -6,5 +6,5 @@ Feel free to fork this repo or Pull to this repo, any changes will be welcomed.
 
 ## Learning and tutorials
 * [Getting the simulator setup](https://github.com/JimmieMitty/Bandit_in_person_tutorial/wiki/Simulator)
-* [Ros 1 Tiago Tutorials](http://wiki.ros.org/Robots/TIAGo/Tutorials)
+* [Ros 1 Tiago Tutorials](http://wiki.ros.org/Robots/TIAGo/Tutorials), This may be extremely slow to load
 * [Docker](https://docker-curriculum.com/)
